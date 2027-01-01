@@ -1,0 +1,2 @@
+﻿status,tool,source_id,draft,question
+PASS,read_acceptance_test,P01-read_acceptance_test,"Use narrow view, add a product and verify the total and currency.",How should QA reproduce the issue?
